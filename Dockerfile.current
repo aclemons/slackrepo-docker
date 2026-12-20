@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.29.0@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
-FROM aclemons/slackware:current-full@sha256:3e3a63e03c5af6e38bb3189c1e12b012ea332b6a5d3b563e9f15a04217ad3b79
+FROM aclemons/slackware:current-full@sha256:4e7da34ff3157b458b95011d3c2d03e35f075bd6d509426993ca74531ba13620
 
 COPY scripts/install_slackrepo.sh /
 RUN ./install_slackrepo.sh && rm /install_slackrepo.sh
