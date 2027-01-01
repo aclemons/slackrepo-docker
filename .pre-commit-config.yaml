@@ -39,7 +39,7 @@ repos:
       - id: zizmor
 
   - repo: https://github.com/crate-ci/typos
-    rev: v1.53.0
+    rev: 83ad6785b516791a8063232fa0d4d45a9a58dabb  # frozen: v1.54.0
     hooks:
       - id: typos
 
