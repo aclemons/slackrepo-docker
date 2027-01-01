@@ -24,7 +24,7 @@ repos:
         args: [-x]
 
   - repo: https://github.com/hadolint/hadolint
-    rev: 705243a7125060530cad1a88f8b04c39934a8345 # frozen: v2.17.0
+    rev: 9d75f797d356d495aa12dc0d4d0afc03f418d57b # frozen: v2.20.0
     hooks:
       - id: hadolint-docker
 
